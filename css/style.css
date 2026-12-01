@@ -50,3 +50,39 @@ nav a:hover {
   color: #2E1C0B;
   transform: translate(-2px);
 }
+
+.intro-seccion {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  max-width: 1150px;
+  margin: 60px auto 50px auto;
+  padding: 0 30px;
+}
+
+.contenedor-imagen {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.imagen-ladeada {
+  width: 450px;
+  max-width: 100%;
+  height: auto;
+  background-color: #ffffff;
+  padding: 15px 15px 45px 15px;
+  border-radius: 4px;
+  box-shadow: 0 10px 25px rgba(46, 28, 11, 0.2);
+  transform: rotate(-3deg);
+  transition: transform 0.3s ease;
+}
+
+.imagen-ladeada:hover {
+  transform: rotate(0deg) scale(1.02);
+}
+
+.contenedor-texto {
+  flex: 1.5;
+  min-width: 300px;
+}
