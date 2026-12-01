@@ -8,7 +8,7 @@ body{
 }
 
 header{
-  background-color: #2E1C0B;
+  background-color: #B49679;
   padding: 35px 20px 0 20px;
   text-align: center;
   width: 100%;
@@ -21,4 +21,32 @@ header h1 {
   text-align: center;
   letter-spacing: 6px;
   text-transform: uppercase;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 15px 0 25px 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+nav a {
+  display: inline-block;
+  background-color: #2E1C0B;
+  color: #F0DFC8;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: 1px solid #4F2E1B;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #F0DFC8;
+  color: #2E1C0B;
+  transform: translate(-2px);
 }
