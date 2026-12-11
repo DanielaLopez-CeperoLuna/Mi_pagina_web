@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: antiquewhite;
+    color: #2E1C0B;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.cabecera-principal {
+    background-color: #B09377;
+    padding: 25px 20px 28px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.cabecera-principal h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 4.5em;
+    font-weight: 600;
+    color: #F4E9DA;
+    margin: 0 0 18px 0;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    line-height: 1;
+}
+
+main {
+    max-width: 1240px;
+    margin: 30px auto;
+    padding: 0 25px;
+}
+
+.hero-banner {
+    position: relative;
+    width: 100%;
+    height: 480px;
+    border-radius: 22px;
+    overflow: hidden;
+    margin-bottom: 55px;
+    box-shadow: 0 12px 30px rgba(46, 28, 11, 0.15);
+    display: flex;
+    align-items: center;
+}
+
